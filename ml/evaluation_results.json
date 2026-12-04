@@ -1,0 +1,183 @@
+{
+  "evaluation_date": "2026-10-23T23:08:35.057150",
+  "dataset": "C:\\Users\\HomePC\\Downloads\\healai-pro\\ml\\dataset\\Training.csv",
+  "methodology": "Profile-level stratified group split (prevents exact duplicate leakage). Training augmented with partial symptom reports (1-24 per training profile). RandomForestClassifier with fixed seed.",
+  "random_state": 42,
+  "classes": [
+    "Common Cold",
+    "Migraine",
+    "Gastroenteritis",
+    "Pneumonia",
+    "Diabetes"
+  ],
+  "dataset_stats": {
+    "total_rows": 600,
+    "distinct_profiles": 42,
+    "duplicate_rows": 558
+  },
+  "split": {
+    "method": "StratifiedGroupKFold on distinct profiles",
+    "fold_used": 0,
+    "train_rows": 540,
+    "train_profiles": 34,
+    "test_rows": 60,
+    "test_profiles": 8,
+    "profile_leakage": 0
+  },
+  "evaluations": {
+    "full_profiles": {
+      "description": "Held-out complete symptom profiles",
+      "n_samples": 60,
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "per_class": {
+        "Common Cold": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        "Migraine": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        "Gastroenteritis": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        "Pneumonia": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12
+        },
+        "Diabetes": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12
+        }
+      },
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "partial_reports": {
+      "description": "Partial symptom reports matching app usage",
+      "n_samples": 660,
+      "accuracy": 0.9954545454545455,
+      "macro_precision": 0.9926138876603273,
+      "macro_recall": 0.9939393939393939,
+      "macro_f1": 0.9932067732774984,
+      "per_class": {
+        "Common Cold": {
+          "precision": 1.0,
+          "recall": 0.9848484848484849,
+          "f1": 0.9923664122137404,
+          "support": 66
+        },
+        "Migraine": {
+          "precision": 0.9705882352941176,
+          "recall": 1.0,
+          "f1": 0.9850746268656716,
+          "support": 66
+        },
+        "Gastroenteritis": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 264
+        },
+        "Pneumonia": {
+          "precision": 0.9924812030075187,
+          "recall": 1.0,
+          "f1": 0.9962264150943396,
+          "support": 132
+        },
+        "Diabetes": {
+          "precision": 1.0,
+          "recall": 0.9848484848484849,
+          "f1": 0.9923664122137404,
+          "support": 132
+        }
+      },
+      "confusion_matrix": [
+        [
+          65,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          66,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          264,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          132,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          130
+        ]
+      ]
+    }
+  }
+}

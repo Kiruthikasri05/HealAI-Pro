@@ -1,0 +1,17 @@
+symptoms,disease,severity,category
+"fever,cough,fatigue,sore_throat,headache,body_pain",Influenza,Moderate,Infectious
+"fever,cough,shortness_of_breath,fatigue,loss_of_taste,body_pain",COVID-19,High,Respiratory
+"cough,sore_throat,runny_nose,sneezing,headache",Common Cold,Low,Respiratory
+"headache,nausea,sensitivity_to_light,dizziness",Migraine,Moderate,Neurological
+"nausea,vomiting,stomach_pain,diarrhea,fever",Gastroenteritis,Moderate,Digestive
+"chest_discomfort,shortness_of_breath,dizziness,fatigue",Hypertension / Cardiac Risk,High,Cardiovascular
+"fever,cough,chest_discomfort,shortness_of_breath,fatigue",Pneumonia,High,Respiratory
+"shortness_of_breath,cough,wheezing,chest_discomfort",Asthma Exacerbation,High,Respiratory
+"fever,headache,joint_pain,body_pain,skin_rash",Dengue Fever,High,Infectious
+"fever,stomach_pain,headache,fatigue,diarrhea",Typhoid,High,Infectious
+"skin_rash,itching,swelling,redness",Allergic Reaction,Moderate,Dermatological
+"stomach_pain,nausea,heartburn,bloating",Gastritis,Low,Digestive
+"fatigue,excessive_thirst,frequent_urination,blurry_vision",Diabetes Screen Alert,Moderate,Endocrine
+"dizziness,fatigue,pale_skin,shortness_of_breath",Anemia,Moderate,Hematological
+"fever,chills,sweating,headache,nausea",Malaria,High,Infectious
+"severe_chest_pain,loss_of_consciousness,severe_difficulty_breathing",Medical Emergency / Acute Distress,Emergency,Cardiovascular

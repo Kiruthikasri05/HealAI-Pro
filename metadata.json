@@ -1,0 +1,6 @@
+{
+  "name": "HealAI Pro",
+  "description": "AI-Based Smart Healthcare Diagnosis Assistant with symptom prediction, medical report OCR, 24/7 AI chatbot, and clinical decision support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
