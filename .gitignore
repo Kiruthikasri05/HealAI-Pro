@@ -1,7 +1,28 @@
+# Dependencies
 node_modules/
+
+# Build files
 build/
 dist/
 coverage/
+
+# System files
 .DS_Store
 *.log
-.env*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Backup files
+backups/
+
+# Temporary files
+.tmp-list-models.mjs
+.tmp-repro.ts
+
+# Python cache
+__pycache__/
+*.py[cod]
+
